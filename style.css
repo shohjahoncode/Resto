@@ -1,0 +1,487 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 400;
+}
+
+/* Universal */
+
+.container{
+    width: 1280px;
+    margin: 0 auto;
+}
+.section_title{
+    text-align: center;
+}
+.section_title h2{
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 64px;
+}
+.section_title p{
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    color: #E76F51;
+}
+
+/* Navbar */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 20px;
+}
+nav h2{
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 96px;
+}
+
+/* Hero */
+
+#hero{
+    padding: 30px 0px 0px 0px;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero_img{
+    width: 600px;
+    height: 837px;
+}
+.hero_img img{
+    width: 100%;
+}
+.hero_text h1{
+    color: #000000;
+    font-size: 48px;
+}
+.hero_text h1 span{
+    color: #2A9D8F;
+}
+.btn{
+    background-color: #E76F51;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+}
+.cerca{
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    color: black;
+    background-color: white;
+}
+.button{
+    padding: 100px 0px;
+}
+.Iconos_hero{
+    display: flex;
+    justify-content: space-between;
+}
+.icon_1{
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    padding: 0px 55px;
+}
+.icon h3{
+    color: black;
+    padding-top: 10px;
+    font-size: 20px;
+}
+
+/* Especialidades de la Casa */
+
+#especialidades{
+    padding: 60px 0px;
+    background-color: #EFEFEF;
+}
+.especialidades{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0px;
+}
+.especialidades_text h4{
+    color: #E76F51;
+    font-size: 24px;
+    position: relative;
+    padding-bottom: 20px;
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.especialidades_text h4::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 40px;
+    width: 300px;
+    height: 1px;
+    background-color: #333333;
+}
+.especialidades_text h2{
+    color: black;
+    font-size: 42px;
+    position: relative;
+    padding-bottom: 40px;
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.especialidades_text h2::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 130px;
+    width: 200px;
+    height: 1px;
+    background-color: #333333;
+}
+.especialidades_text p{
+    color: #333333;
+    font-size: 18px;
+}
+.especialidades_text h5{
+    color: black;
+    font-size: 24px;
+    font-weight: 600;
+    padding: 20px 0px;
+}
+.especialidades_text{
+    width: 493px;
+}
+.btn_1{
+    color: white;
+    border: none;
+    font-size: 20px;
+    background-color: #2A9D8F;
+    padding: 8px 40px;
+    border-radius: 15px;
+}
+
+/* Menu */
+
+#menu{
+    padding: 60px 0px;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px;
+}
+.cafecito{
+    display: flex;
+    align-items: center;
+}
+.cafe_brands>h2{
+    color: #333333;
+    font-family: "Josefin Sans", sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    text-align: center;
+    font-size: 42px;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+.cafe_brand{
+    padding: 30px 0px;
+}
+.cafe_brand h5{
+    color: #333333;
+    font-size: 22px;
+    font-weight: 500;
+    padding-bottom: 9px;
+}
+.cafe_brand h5 span{
+    color: #333333;
+    font-size: 20px;
+    font-weight: 300;
+    padding-left: 15px
+}
+.cafe_brand h6{
+    color: #333333;
+    font-size: 18px;
+}
+.cafecito_text{
+    padding-left: 15px;
+}
+
+/* Comentarios */
+
+#comentarios{
+    padding: 60px 0px;
+}
+.comentarios{
+    background-image: url(img/pexels-ella-olsson-1640770\ 1.png);
+    padding: 100px 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 20px;
+}
+.comentarios p{
+    color: white;
+    font-size: 36px;
+    padding: 45px 0px;
+}
+.comentarios h4{
+    color: white;
+    font-size: 24px;
+    font-family: "Josefin Sans", sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    padding-bottom: 70px;
+}
+.ellip{
+    padding-left: 70px;
+}
+
+/* Nosotros */
+
+#nosotros{
+    padding: 60px 0px;
+}
+.nosotros{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+.card{
+    position: relative;
+}
+.card_text{
+    position: absolute;
+    bottom: 21px;
+    left: 40px;
+    background-color: white;
+    width: 270px;
+    height: 130px;
+    text-align: center;
+    padding: 12px;
+}
+.card_text h3{
+    color: #333333;
+    font-size: 22px;
+    font-weight: 600;
+}
+.card_text p{
+    color: #333333;
+    font-size: 20px;
+    padding: 18px 0px;
+}
+.sociales{
+    color: #0A66C2;
+}
+.linke{
+    padding: 0px 30px;
+}
+
+/* Reservacion */
+
+#reservacion{
+    margin: 60px 0px 150px 0px;
+    background-image: url(img/pexels-ketut-subiyanto-4350114\ \(1\)\ 1\ \(1\).png);
+    height: 775px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.formulario{
+    width: 430px;
+    height: 740px;
+    background-color: rgba(0, 0, 0, 80%);
+    border-radius: 5px;
+    position: absolute;
+    right: 120px;
+    top: 90px;
+    padding: 55px 40px 30px 40px;
+}
+.section_title_1 h2{
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 64px;
+    text-align: center;
+    color: white;
+}
+.section_title_1 p{
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    color: #E76F51;
+    text-align: center;
+}
+.formulario form>input{
+    width: 100%;
+    padding: 8px 0px 10px 9px;
+    font-size: 24px;
+    outline: none;
+    border-radius: 5px;
+    border: none;
+}
+.formulario input{
+    margin: 10px 0px;
+}
+.feche input{
+    width: 48%;
+    padding: 8px 0px 10px 9px;
+    font-size: 24px;
+    outline: none;
+    border-radius: 5px;
+    border: none;
+}
+.feche{
+    display: flex;
+    column-gap: 10px;
+}
+.contact_input{
+    height: 114px;
+    padding: 8px 0px 10px 9px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 18px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.4);
+    margin: 10px 0px;
+}
+.contact_input::placeholder{
+    font-size: 24px;
+}
+.btn_2{
+    color: white;
+    border: none;
+    font-size: 20px;
+    background-color: #2A9D8F;
+    padding: 8px 40px;
+    border-radius: 15px;
+    width: 100%;
+    margin: 8px 0px;
+}
+
+/* Footer */
+
+footer{
+    padding: 30px 0px;
+    background-color: #333333;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+}
+.Izquierdo h2{
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 96px;
+    color: #FEFEFE;
+}
+.Izquierdo p{
+    padding: 45px 0px;
+    color: white;
+    font-size: 18px;
+}
+.Izquierdo h5{
+    padding: 0px 0px 45px 0px;
+    color: white;
+    font-size: 18px;
+}
+.centro h4{
+    color: #E76F51;
+    font-size: 24px;
+    position: relative;
+    padding-bottom: 20px;
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.centro h4::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 40px;
+    width: 155px;
+    height: 1px;
+    background-color: white;
+}
+.horarios_1 a{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    padding-right: 10px;
+}
+.horarios_1{
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    color: white;  
+    padding: 10px 0px; 
+}
+.horarios_2{
+    padding-bottom: 32px;
+}
+.centro>a{
+    font-size: 18px;
+    color: white; 
+    text-decoration: none;
+}
+.centro>a span{
+    margin-right: 10px;
+}
+.derecha h4{
+    color: #E76F51;
+    font-size: 24px;
+    position: relative;
+    padding-bottom: 20px;
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.derecha h4::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 40px;
+    width: 155px;
+    height: 1px;
+    background-color: white;
+}
+.locat a{
+    font-size: 18px;
+    color: white; 
+    text-decoration: none;
+}
+.locat img{
+    margin-right: 10px;
+    color: white;
+}
+.locat{
+    display: flex;
+    align-items: center;
+    padding: 10px 0px;
+}
+.redes_socilaes{
+    display: flex;
+    justify-content: space-between;
+}
